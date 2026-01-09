@@ -1,0 +1,29 @@
+# 应用程序配置
+app:
+  name: "JDK 21 Demo"
+  version: "1.0.0"
+  description: "使用 JDK 21 和 Maven 3.9 的简单 Java 项目"
+
+  features:
+    - "JDK 21 字符串模板"
+    - "记录模式（Record Patterns）"
+    - "虚拟线程"
+    - "序列集合"
+    - "结构化并发"
+
+# 服务器配置
+server:
+  port: 8080
+  host: "localhost"
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
+
+# 功能开关
+features:
+  virtual-threads: true
+  preview-features: true
+  json-output: true
